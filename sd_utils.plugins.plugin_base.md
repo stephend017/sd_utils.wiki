@@ -18,7 +18,7 @@ class PluginBase()
 ```
 
 <a name="sd_utils.plugins.plugin_base.PluginBase.on_register"></a>
-#### on\_register
+### on\_register
 
 ```python
  | on_register(data: Any = None)
@@ -33,7 +33,7 @@ the plugin manager
   plugin from the plugin manager
 
 <a name="sd_utils.plugins.plugin_base.PluginBase.on_search"></a>
-#### on\_search
+### on\_search
 
 ```python
  | on_search(data: Any = None)
@@ -48,7 +48,7 @@ any plugin.
   plugin from the plugin manager
 
 <a name="sd_utils.plugins.plugin_base.PluginBase.on_find"></a>
-#### on\_find
+### on\_find
 
 ```python
  | on_find(data: Any = None) -> Any
@@ -62,7 +62,7 @@ runs when the manager specifically queries this plugin
   plugin from the plugin manager
 
 <a name="sd_utils.plugins.plugin_base.PluginBase.on_iterate"></a>
-#### on\_iterate
+### on\_iterate
 
 ```python
  | on_iterate(data: Any = None)

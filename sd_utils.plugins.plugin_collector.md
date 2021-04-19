@@ -7,7 +7,7 @@
 # sd\_utils.plugins.plugin\_collector
 
 <a name="sd_utils.plugins.plugin_collector.collect_plugins"></a>
-#### collect\_plugins
+## collect\_plugins
 
 ```python
 collect_plugins(registering_file: str, registering_file_name: str, cls: ClassVar[PluginBase] = PluginBase, exclude_files: List[str] = [], assert_one_per_source: bool = True) -> List[str]

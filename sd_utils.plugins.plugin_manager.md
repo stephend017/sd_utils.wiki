@@ -21,7 +21,7 @@ class PluginManager()
 ```
 
 <a name="sd_utils.plugins.plugin_manager.PluginManager.register"></a>
-#### register
+### register
 
 ```python
  | @final
@@ -38,7 +38,7 @@ plugin manager
   class when constructed
 
 <a name="sd_utils.plugins.plugin_manager.PluginManager.run"></a>
-#### run
+### run
 
 ```python
  | @final
@@ -69,7 +69,7 @@ instead the iterate_all function should be used
   function of the called plugin
 
 <a name="sd_utils.plugins.plugin_manager.PluginManager.iterate_all"></a>
-#### iterate\_all
+### iterate\_all
 
 ```python
  | @final
@@ -85,7 +85,7 @@ one of them. Only hook used is on_iterate
   to the on_iterate hook
 
 <a name="sd_utils.plugins.plugin_manager.PluginManager.get_on_search_params"></a>
-#### get\_on\_search\_params
+### get\_on\_search\_params
 
 ```python
  | get_on_search_params(name: str, **kwargs) -> Any
@@ -107,7 +107,7 @@ search function of a plugin given its name
 - `Any` - the arguments to be sent to the on_search function
 
 <a name="sd_utils.plugins.plugin_manager.PluginManager.get_on_find_params"></a>
-#### get\_on\_find\_params
+### get\_on\_find\_params
 
 ```python
  | get_on_find_params(name: str, **kwargs) -> Any
@@ -129,7 +129,7 @@ find function of a plugin given its name
 - `Any` - the arguments to be sent to the on_find function
 
 <a name="sd_utils.plugins.plugin_manager.PluginManager.get_on_register_params"></a>
-#### get\_on\_register\_params
+### get\_on\_register\_params
 
 ```python
  | get_on_register_params(name: str, **kwargs) -> Any
@@ -152,7 +152,7 @@ register function of a plugin given its name
   on_register function
 
 <a name="sd_utils.plugins.plugin_manager.PluginManager.get_on_iterate_params"></a>
-#### get\_on\_iterate\_params
+### get\_on\_iterate\_params
 
 ```python
  | get_on_iterate_params(name: str, **kwargs) -> Any

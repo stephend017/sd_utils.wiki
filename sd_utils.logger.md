@@ -7,7 +7,7 @@
 # sd\_utils.logger
 
 <a name="sd_utils.logger.create_logger"></a>
-#### create\_logger
+## create\_logger
 
 ```python
 create_logger(path: str, level: int = logging.INFO) -> logging.Logger
