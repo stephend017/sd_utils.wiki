@@ -4,6 +4,7 @@
   * [GithubAction](#sd_utils.github_actions.action.GithubAction)
     * [owner](#sd_utils.github_actions.action.GithubAction.owner)
     * [repo](#sd_utils.github_actions.action.GithubAction.repo)
+    * [inputs](#sd_utils.github_actions.action.GithubAction.inputs)
 
 <a name="sd_utils.github_actions.action"></a>
 # sd\_utils.github\_actions.action
@@ -36,4 +37,15 @@ The owner of the github action's source repo
 ```
 
 The source repo of this github action
+
+<a name="sd_utils.github_actions.action.GithubAction.inputs"></a>
+### inputs
+
+```python
+ | @property
+ | inputs() -> Dict[str, Any]
+```
+
+All the inputs defined by the action 
+file stored as a dictionary
 

@@ -1,10 +1,10 @@
 - **[sd_utils]()**
   - **[github]()**
-    - **[fileio](../sd_utils-wiki/sd_utils.github.fileio.md)**
+    - **[fileio](https://github.com/stephend017/sd_utils/wiki/sd_utils.github.fileio)**
   - **[github_actions]()**
-    - **[action](../sd_utils-wiki/sd_utils.github_actions.action.md)**
+    - **[action](https://github.com/stephend017/sd_utils/wiki/sd_utils.github_actions.action)**
   - **[plugins]()**
-    - **[plugin_manager](../sd_utils-wiki/sd_utils.plugins.plugin_manager.md)**
-    - **[plugin_base](../sd_utils-wiki/sd_utils.plugins.plugin_base.md)**
-    - **[plugin_collector](../sd_utils-wiki/sd_utils.plugins.plugin_collector.md)**
-  - **[logger](../sd_utils-wiki/sd_utils.logger.md)**
+    - **[plugin_manager](https://github.com/stephend017/sd_utils/wiki/sd_utils.plugins.plugin_manager)**
+    - **[plugin_base](https://github.com/stephend017/sd_utils/wiki/sd_utils.plugins.plugin_base)**
+    - **[plugin_collector](https://github.com/stephend017/sd_utils/wiki/sd_utils.plugins.plugin_collector)**
+  - **[logger](https://github.com/stephend017/sd_utils/wiki/sd_utils.logger)**
