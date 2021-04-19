@@ -3,6 +3,7 @@
 * [sd\_utils.github\_actions.action](#sd_utils.github_actions.action)
   * [GithubAction](#sd_utils.github_actions.action.GithubAction)
     * [owner](#sd_utils.github_actions.action.GithubAction.owner)
+    * [repo](#sd_utils.github_actions.action.GithubAction.repo)
 
 <a name="sd_utils.github_actions.action"></a>
 # sd\_utils.github\_actions.action
@@ -25,4 +26,14 @@ Metadata class about a github action
 ```
 
 The owner of the github action's source repo
+
+<a name="sd_utils.github_actions.action.GithubAction.repo"></a>
+### repo
+
+```python
+ | @property
+ | repo() -> str
+```
+
+The source repo of this github action
 
