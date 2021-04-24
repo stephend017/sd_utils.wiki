@@ -1,10 +1,23 @@
 - **[sd_utils]()**
-  - **[github]()**
-    - **[fileio](https://github.com/stephend017/sd_utils/wiki/sd_utils.github.fileio)**
   - **[github_actions]()**
     - **[action](https://github.com/stephend017/sd_utils/wiki/sd_utils.github_actions.action)**
-  - **[plugins]()**
-    - **[plugin_manager](https://github.com/stephend017/sd_utils/wiki/sd_utils.plugins.plugin_manager)**
-    - **[plugin_base](https://github.com/stephend017/sd_utils/wiki/sd_utils.plugins.plugin_base)**
-    - **[plugin_collector](https://github.com/stephend017/sd_utils/wiki/sd_utils.plugins.plugin_collector)**
   - **[logger](https://github.com/stephend017/sd_utils/wiki/sd_utils.logger)**
+  - **[models]()**
+    - **[field](https://github.com/stephend017/sd_utils/wiki/sd_utils.models.field)**
+    - **[model](https://github.com/stephend017/sd_utils/wiki/sd_utils.models.model)**
+  - **[func](https://github.com/stephend017/sd_utils/wiki/sd_utils.func)**
+  - **[plugins]()**
+    - **[plugin_collector](https://github.com/stephend017/sd_utils/wiki/sd_utils.plugins.plugin_collector)**
+    - **[plugin_base](https://github.com/stephend017/sd_utils/wiki/sd_utils.plugins.plugin_base)**
+    - **[plugin_manager](https://github.com/stephend017/sd_utils/wiki/sd_utils.plugins.plugin_manager)**
+  - **[github]()**
+    - **[fileio](https://github.com/stephend017/sd_utils/wiki/sd_utils.github.fileio)**
+  - **[api]()**
+    - **[client](https://github.com/stephend017/sd_utils/wiki/sd_utils.api.client)**
+    - **[request](https://github.com/stephend017/sd_utils/wiki/sd_utils.api.request)**
+    - **[service](https://github.com/stephend017/sd_utils/wiki/sd_utils.api.service)**
+    - **[endpoint](https://github.com/stephend017/sd_utils/wiki/sd_utils.api.endpoint)**
+    - **[impl]()**
+      - **[flask](https://github.com/stephend017/sd_utils/wiki/sd_utils.api.impl.flask)**
+    - **[provider](https://github.com/stephend017/sd_utils/wiki/sd_utils.api.provider)**
+    - **[error](https://github.com/stephend017/sd_utils/wiki/sd_utils.api.error)**
