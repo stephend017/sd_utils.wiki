@@ -25,6 +25,7 @@ then returns the list of plugins processed
   as a plugin
 - `assert_one_per_source` _bool_ - asserts that only 1 plugin may be
   defined in each source file
+  
 
 **Returns**:
 
